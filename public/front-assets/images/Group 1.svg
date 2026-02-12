@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="273" height="113" viewBox="0 0 273 113">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 24.167px;
+        fill: #a09c9c;
+        font-family: "Barlow Condensed";
+        font-weight: 300;
+      }
+
+      .cls-1, .cls-2 {
+        text-anchor: middle;
+      }
+
+      .cls-2 {
+        font-size: 121.667px;
+        fill: #fff;
+        font-family: "Dharma Gothic E";
+      }
+    </style>
+  </defs>
+  <text id="HD_FINE_ART_PRINTING_" data-name="HD FINE ART PRINTING   " class="cls-1" x="-18.257" y="96">HD FINE ART PRINTING</text>
+  <text id="RALLICO" class="cls-2" x="-126.994" y="1.902">RALLICO</text>
+</svg>
